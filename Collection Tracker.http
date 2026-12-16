@@ -1,0 +1,6 @@
+@Collection_Tracker_HostAddress = http://localhost:5156
+
+GET {{Collection_Tracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
