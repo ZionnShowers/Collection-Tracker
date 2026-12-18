@@ -20,7 +20,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
     {
-        policy.WithOrigins("http://localhost:3000")
+        policy.WithOrigins("http://localhost:3000", "https://collection-tracker-next-js-frontend.vercel.app")
         //this allows our Content-Type
         .AllowAnyHeader()
         //This allows our GET, PUT, POST ETC
